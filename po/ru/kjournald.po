@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: kjournald\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2026-09-06 18:06+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"PO-Revision-Date: 2026-12-19 08:14+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -80,25 +80,25 @@ msgstr "Просмотр журнала Journald"
 #, kde-format
 msgctxt "Radio box option, log priority value"
 msgid "Emergency"
-msgstr "Cистема не работоспособна"
+msgstr "Система не работоспособна"
 
 #: org/kde/kjournald/filtercriteriamodel.cpp:23
 #, kde-format
 msgctxt "Radio box option, log priority value"
 msgid "Alert"
-msgstr "Cистема требует немедленного вмешательства"
+msgstr "Система требует немедленного вмешательства"
 
 #: org/kde/kjournald/filtercriteriamodel.cpp:25
 #, kde-format
 msgctxt "Radio box option, log priority value"
 msgid "Critical"
-msgstr "Cостояние системы критическое"
+msgstr "Состояние системы критическое"
 
 #: org/kde/kjournald/filtercriteriamodel.cpp:27
 #, kde-format
 msgctxt "Radio box option, log priority value"
 msgid "Error"
-msgstr "Cообщения об ошибках"
+msgstr "Сообщения об ошибках"
 
 #: org/kde/kjournald/filtercriteriamodel.cpp:29
 #, kde-format
@@ -110,7 +110,7 @@ msgstr "Предупреждения о возможных проблемах"
 #, kde-format
 msgctxt "Radio box option, log priority value"
 msgid "Notice"
-msgstr "Cообщения о нормальных, но важных событиях"
+msgstr "Сообщения о нормальных, но важных событиях"
 
 #: org/kde/kjournald/filtercriteriamodel.cpp:33
 #, kde-format
